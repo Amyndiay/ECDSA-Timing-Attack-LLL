@@ -82,3 +82,4 @@ Après publication, citer une version immuable (tag Git ou DOI Zenodo), par exem
 > Ndiaye, A. (2026). *TPM-FAIL — étude du filtrage temporel et de l'attaque HNP (P-256)* [Code source]. GitHub. Version `v1.0.0`.
 
 Remplacer cette référence par l'URL réelle du dépôt et, idéalement, un DOI Zenodo une fois le dépôt publié.
+# ECDSA-Timing-Attack-LLL
