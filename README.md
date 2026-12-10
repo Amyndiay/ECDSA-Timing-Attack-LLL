@@ -129,7 +129,7 @@ Si vous utilisez ce code dans un travail académique ou technique, merci de le
 citer comme suit :
 
 > Ndiaye, A. (2026). *ECDSA-Timing-Attack-LLL : cryptanalyse d'ECDSA par
-> réduction de réseaux et exploitation de fuites partielles sur les nonces*
+> réduction de réseaux et exploitation de fuites partielles sur les nonces à l'aide de l'algorithme LLL*
 > [Code source]. GitHub.
 > https://github.com/Amyndiay/ECDSA-Timing-Attack-LLL
 
