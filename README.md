@@ -123,18 +123,6 @@ Sur le jeu TPM-FAIL `intel-root` :
 Ces valeurs sont propres au jeu de données, au filtrage et aux paramètres
 retenus. Elles ne doivent pas être généralisées sans réévaluation.
 
-## Avant toute publication
-
-1. Confirmer la licence et les conditions d'accès au dataset.
-2. Vérifier le digest utilisé pour chaque signature.
-3. Vérifier les coordonnées publiques `Qx` et `Qy` avec la source de référence.
-4. Exécuter le notebook ou le script dans un environnement propre et archiver
-   les versions des dépendances.
-5. Ajouter les figures et tableaux uniquement après une exécution reproductible,
-   sans données privées.
-
-## Citation
-
 ## Citation
 
 Si vous utilisez ce code dans un travail académique ou technique, merci de le
